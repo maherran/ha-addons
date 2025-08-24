@@ -1,0 +1,11 @@
+{
+  "name": "WhatsApp Bot",
+  "version": "1.0.0",
+  "slug": "whatsapp_bot",
+  "description": "Add-on para Home Assistant con WhatsApp (Baileys)",
+  "arch": ["amd64", "armv7", "armhf", "aarch64"],
+  "startup": "application",
+  "boot": "auto",
+  "options": {},
+  "schema": {}
+}
